@@ -1,0 +1,17 @@
+body{
+    font-family:Arial;
+    margin:20px;
+}
+
+li{
+    margin:10px 0;
+}
+
+.completed{
+    text-decoration:line-through;
+    color:gray;
+}
+
+button{
+    margin:5px;
+}
